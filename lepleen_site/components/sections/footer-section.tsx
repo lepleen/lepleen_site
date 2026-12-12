@@ -211,23 +211,19 @@ export function FooterSection() {
           </div>
 
           {/* Social links with magnetic effect */}
-          <div className="mt-16 flex items-center gap-6 flex-wrap justify-center">
-            {["Behance", "GitHub", "LinkedIn", ""].map((social) => (
-              <MagneticButton
-                key={social}
-                as="a"
-                href="https://www.behance.net/Lepleen "
-                href="https://www.linkedin.com/in/Lepleen "
-                href="https://www.github.com/Lepleen "
-                target="_blank"
-                strength={0.5}
-              >
-                <span className="font-nohemi text-xs uppercase tracking-widest text-white/40 hover:text-white transition-colors duration-200 px-2 py-1">
-                  {social}
-                </span>
-              </MagneticButton>
-            ))}
-          </div>
+<div className="mt-16 flex items-center gap-6 flex-wrap justify-center">
+  {[
+    { name: "Behance", href: "https://www.behance.net/Lepleen" },
+    { name: "GitHub", href: "https://github.com/Lepleen" },
+    { name: "LinkedIn", href: "https://www.linkedin.com/in/Lepleen" },
+  ].map((social) => (
+    <MagneticButton key={social.name} as="a" href={social.href} strength={0.5}>
+      <span className="font-nohemi text-xs uppercase tracking-widest text-white/40 hover:text-white transition-colors duration-200 px-2 py-1">
+        {social.name}
+      </span>
+    </MagneticButton>
+  ))}
+</div>
         </div>
       </div>
 

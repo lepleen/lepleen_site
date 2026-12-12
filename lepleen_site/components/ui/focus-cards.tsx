@@ -42,7 +42,7 @@ const Card = memo(function Card({
     category?: string;
     description?: string;
     link?: string;
-    target: string;
+    target?: string;
   };
   index: number;
   hovered: number | null;
